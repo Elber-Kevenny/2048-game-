@@ -1,5 +1,6 @@
 [LINK PARA O CÓDIGO](https://github.com/Elber-Kevenny/2048-game-)
-[LINK DEMONSTRAÇÃO]
+
+[LINK DEMONSTRAÇÃO](https://elber-kevenny.github.io/2048-game-/)
 
 Jogo Clássico 2048
 
